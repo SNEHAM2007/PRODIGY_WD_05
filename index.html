@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="card">
+        <h1>🌤 Weather</h1>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search city...">
+            <button onclick="getWeatherByCity()">🔍</button>
+        </div>
+
+        <button class="location-btn" onclick="getWeatherByLocation()">
+            📍 Use My Location
+        </button>
+
+        <div id="weatherResult" class="weather-box"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
